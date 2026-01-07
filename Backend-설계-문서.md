@@ -4,5 +4,5 @@
 
 - ERD 설계
 
-- Document
+Document
 > [ERD](https://www.erdcloud.com/d/w4zh8yDXTAepksvwp)
