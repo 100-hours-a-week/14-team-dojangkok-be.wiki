@@ -3,4 +3,4 @@
 ## Step 01
 
 - ERD 설계
-[ERD](https://www.erdcloud.com/d/w4zh8yDXTAepksvwp)
+> [ERD](https://www.erdcloud.com/d/w4zh8yDXTAepksvwp)
