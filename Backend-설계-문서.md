@@ -1,7 +1,54 @@
-<html><head></head><body><p data-path-to-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">이모티콘을 모두 제거하고, 깔끔하고 전문적인 느낌의 GitHub Wiki용 마크다운 양식입니다.</p><hr data-path-to-node="1" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><h1 data-path-to-node="2" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Step 01 : ERD &amp; Database Schema</h1><p data-path-to-node="3" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">데이터베이스 모델링 및 스키마 설계에 대한 문서입니다.</p><h2 data-path-to-node="4" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">1. Deliverables (최종 산출물)</h2><p data-path-to-node="5" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">실제 개발 및 유지보수에 사용되는 확정된 데이터베이스 설계 문서입니다.</p><div class="horizontal-scroll-wrapper" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">
-문서 주제 | 바로가기 | 비고
--- | -- | --
-ERD (Entity Relationship Diagram) | ERDCloud 바로가기 | 최신 스키마 구조 시각화
-테이블 정의서 (Table Def.) | Notion 페이지 바로가기 | 컬럼 속성, 타입, 코멘트 상세
+# Backend 설계 문서
 
-</div><hr data-path-to-node="7" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><h2 data-path-to-node="8" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">2. Design Log (설계 히스토리)</h2><p data-path-to-node="9" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">ERD가 확정되기까지의 의사결정 과정, 이슈 트래킹, 리뷰 내역을 기록한 참고 문서입니다.</p><h3 data-path-to-node="10" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Design Considerations (설계 중 고민)</h3><p data-path-to-node="11" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">초기 모델링 과정에서 발생한 기술적 이슈, Trade-off 분석, 그리고 최종 의사결정에 대한 기록입니다.</p><ul data-path-to-node="12" style="padding-inline-start: 32px; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="12,0,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="12,0,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">주요 내용:</b> 정규화/반정규화 결정, 데이터 무결성 전략, 성능 최적화 포인트 등</p></li><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="12,1,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="12,1,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Link:</b> <b data-path-to-node="12,1,0" data-index-in-node="6" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><response-element class="" ng-version="0.0.0-PLACEHOLDER" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><link-block _nghost-ng-c2006642325="" class="ng-star-inserted" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><!----><!----><a _ngcontent-ng-c2006642325="" target="_blank" rel="noopener" externallink="" _nghost-ng-c2968312321="" jslog="197247;track:generic_click,impression,attention;BardVeMetadataKey:[[&quot;r_ef1454a1212d852f&quot;,&quot;c_431082b3618df4d5&quot;,null,&quot;rc_75290070eed229c1&quot;,null,null,&quot;ko&quot;,null,1,null,null,1,0]]" href="https://www.notion.so/PL-2e1e61ce63b180719a80d0716498dcf4?source=copy_link" class="ng-star-inserted" data-hveid="0" decode-data-ved="1" data-ved="0CAAQ_4QMahgKEwjUlZDz3_qRAxUAAAAAHQAAAAAQtx0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">설계 중 고민 상세 보기</a><!----></link-block><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----></response-element></b></p></li></ul><h3 data-path-to-node="13" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Review &amp; Feedback (피드백 반영)</h3><p data-path-to-node="14" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">PL(Project Leader) 미팅 및 팀 내 코드 리뷰를 통해 수집된 피드백과 이를 반영하여 수정된 내역입니다.</p><ul data-path-to-node="15" style="padding-inline-start: 32px; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="15,0,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="15,0,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">주요 내용:</b> 도메인 로직 검증, 네이밍 컨벤션 통일, 관계(Relationship) 재설정 등</p></li><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="15,1,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="15,1,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Link:</b> <b data-path-to-node="15,1,0" data-index-in-node="6" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><response-element class="" ng-version="0.0.0-PLACEHOLDER" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><link-block _nghost-ng-c2006642325="" class="ng-star-inserted" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><!----><!----><a _ngcontent-ng-c2006642325="" target="_blank" rel="noopener" externallink="" _nghost-ng-c2968312321="" jslog="197247;track:generic_click,impression,attention;BardVeMetadataKey:[[&quot;r_ef1454a1212d852f&quot;,&quot;c_431082b3618df4d5&quot;,null,&quot;rc_75290070eed229c1&quot;,null,null,&quot;ko&quot;,null,1,null,null,1,0]]" href="https://www.notion.so/ERD-2e4e61ce63b180059861dc5779360969?source=copy_link" class="ng-star-inserted" data-hveid="0" decode-data-ved="1" data-ved="0CAAQ_4QMahgKEwjUlZDz3_qRAxUAAAAAHQAAAAAQuB0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">PL 미팅 피드백 정리 보기</a></link-block></response-element></b></p></li></ul></body></html>이모티콘을 모두 제거하고, 깔끔하고 전문적인 느낌의 GitHub Wiki용 마크다운 양식입니다.Step 01 : ERD & Database Schema데이터베이스 모델링 및 스키마 설계에 대한 문서입니다.1. Deliverables (최종 산출물)실제 개발 및 유지보수에 사용되는 확정된 데이터베이스 설계 문서입니다.문서 주제바로가기비고ERD (Entity Relationship Diagram)[ERDCloud 바로가기](https://www.erdcloud.com/d/HyfqWhM7wnWohXKog)최신 스키마 구조 시각화테이블 정의서 (Table Def.)[Notion 페이지 바로가기](https://www.notion.so/2e2e61ce63b180178e3bd31d19b904f4?source=copy_link)컬럼 속성, 타입, 코멘트 상세2. Design Log (설계 히스토리)ERD가 확정되기까지의 의사결정 과정, 이슈 트래킹, 리뷰 내역을 기록한 참고 문서입니다.Design Considerations (설계 중 고민)초기 모델링 과정에서 발생한 기술적 이슈, Trade-off 분석, 그리고 최종 의사결정에 대한 기록입니다.주요 내용: 정규화/반정규화 결정, 데이터 무결성 전략, 성능 최적화 포인트 등Link: [설계 중 고민 상세 보기](https://www.notion.so/PL-2e1e61ce63b180719a80d0716498dcf4?source=copy_link)Review & Feedback (피드백 반영)PL(Project Leader) 미팅 및 팀 내 코드 리뷰를 통해 수집된 피드백과 이를 반영하여 수정된 내역입니다.주요 내용: 도메인 로직 검증, 네이밍 컨벤션 통일, 관계(Relationship) 재설정 등Link: [PL 미팅 피드백 정리 보기](https://www.notion.so/ERD-2e4e61ce63b180059861dc5779360969?source=copy_link)
+서비스의 백엔드 구조와 데이터베이스 설계를 정리한 문서입니다.  
+ERD, 테이블 정의서, 그리고 설계 과정에서 나온 고민과 피드백을 함께 정리했습니다.
+
+---
+
+## Step 01. ERD 설계
+
+### ERD 다이어그램
+- https://www.erdcloud.com/d/HyfqWhM7wnWohXKog
+
+전체 도메인 구조(회원, 매물, 채팅, 파일, 인증 등)를 한 눈에 보기 위한 다이어그램입니다.
+
+---
+
+### 테이블 정의서
+- https://www.notion.so/2e2e61ce63b180178e3bd31d19b904f4
+
+각 테이블의 역할, 컬럼, 인덱스, 제약 조건 등을 정리한 문서입니다.  
+
+---
+
+## 설계 범위
+
+이번 ERD는 아래 도메인들을 중심으로 설계되었습니다.
+
+- 회원 / 인증 (`Member`, `SocialAuth`, `WithdrawnMember`)
+- 매물 (`PropertyPost`, `Bookmark`, `PropertyPostMedia`)
+- 채팅 (`PropertyChatSession`, `PropertyChatMessage`, `MessageReadState`)
+- 파일 (`MediaAsset` 및 연결 테이블)
+
+---
+
+## 설계 방향
+
+이번 설계에서 중점적으로 고려한 포인트는 다음과 같습니다.
+
+- 탈퇴 회원이 있어도 서비스 자산 데이터는 유지
+- 트래픽이 많은 조회(매물 목록, 채팅 메시지)에 대한 성능 고려
+- 채팅/파일/인증 등 도메인이 늘어나도 구조를 크게 바꾸지 않아도 되는 확장성
+- 운영, 감사, 정책 변경에 대응할 수 있는 상태 관리 구조
+
+---
+
+## 기타 문서
+
+아래 문서들은 ERD와 테이블을 설계하면서 함께 정리한 메모들입니다.
+
+- 설계 중 고민:  
+  https://www.notion.so/PL-2e1e61ce63b180719a80d0716498dcf4
+
+- PL 미팅 피드백 정리:  
+  https://www.notion.so/ERD-2e4e61ce63b180059861dc5779360969
