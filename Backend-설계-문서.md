@@ -63,5 +63,5 @@ ERD, 테이블 정의서, 그리고 설계 과정에서 나온 고민과 피드�
 - https://docs.google.com/spreadsheets/d/14H-hoPCsGEKy-4K0nhEkgLBL4oSL4IBAlWwACiY8yKw/edit?usp=sharing
 
 클라이언트(웹/앱)와 서버가 주고받는 요청/응답 규격을 표로 정리한 문서입니다.
-각 API의 Method, URI, Request Body/Query/Path Parameter, Response(성공/실패), 에러 코드, 기능/시나리오를 포함하며, 
+각 API의 Method, URI, Request Body, Response(성공/실패), 에러 코드, 기능/시나리오를 포함하며, 
 구현/테스트/협업 시 단일 기준(source of truth)으로 활용됩니다.
