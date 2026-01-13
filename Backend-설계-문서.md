@@ -8,7 +8,7 @@ ERD, 테이블 정의서, 그리고 설계 과정에서 나온 고민과 피드�
 ## Step 01. ERD 설계
 
 ### ERD 다이어그램
-- https://www.erdcloud.com/d/5DmAJDtA5eeinMoiG
+- https://www.erdcloud.com/d/E5L4uENGevkswngzW
 
 전체 도메인 구조(회원, 매물, 채팅, 파일, 인증 등)를 한 눈에 보기 위한 다이어그램입니다.
 
