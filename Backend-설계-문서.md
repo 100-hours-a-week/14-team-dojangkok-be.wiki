@@ -53,7 +53,7 @@ ERD, 테이블 정의서, 그리고 설계 과정에서 나온 고민과 피드�
   https://www.notion.so/PL-2e1e61ce63b180719a80d0716498dcf4
 
 - PL 미팅 피드백 정리:  
-  https://www.notion.so/ERD-2e4e61ce63b180059861dc5779360969
+  https://www.notion.so/PL-2e7e61ce63b180a9b781eb2bb33cf0c4?source=copy_link
 
 ---
 
